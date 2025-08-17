@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>ACTIVITY 3</title>
+</head>
+<body>
+
+  <script>
+const fakeData = {
+  location: { name: "Manila" },
+  current: {
+    temp_c: 30,
+    condition: { text: "Partly Cloudy" },
+  },
+};
+
+const {
+  location: { name },
+  current: { temp_c, condition: { text } },
+} = fakeData;
+
+console.log(`Weather in ${name}: ${temp_c}°C and ${text}`); </script>
+</body>
+</html>
